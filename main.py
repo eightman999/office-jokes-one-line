@@ -1,6 +1,6 @@
 import os
 
-LINE = "The meeting could have been an email, but the email became a thread, and the thread just scheduled a follow-up meeting."
+LINE = "Reply-all is our office's only cardio: one accidental click and 400 people are suddenly running."
 
 
 def main():
